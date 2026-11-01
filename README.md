@@ -59,7 +59,7 @@
   <tr>
     <td align="center"><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/></a></td>
     <td align="center"><a href="https://www.selenium.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="Selenium" width="40" height="40"/></a></td>
-    <td align="center"><a href="https://testng.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/testng/testng-original.svg" alt="TestNG" width="40" height="40"/></a></td>
+    <td align="center"><a href="https://maven.apache.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="Maven" width="40" height="40"/></a></td>
     <td align="center"><a href="https://cucumber.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cucumber/cucumber-plain.svg" alt="Cucumber" width="40" height="40"/></a></td>
   </tr>
 </table>
@@ -71,8 +71,8 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=apoorv404&show_icons=true&locale=en" alt="apoorv404" />
-</p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=apoorv404&theme=github" alt="GitHub profile statistics for Apoorv404" />
+</div>
 <p align="center">
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=apoorv404&" alt="apoorv404" />
 </p>
